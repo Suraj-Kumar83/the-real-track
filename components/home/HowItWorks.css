@@ -1,0 +1,405 @@
+
+/* =========================================
+   HOW IT WORKS SECTION
+========================================= */
+
+.how-it-works-section {
+  padding: 25px 0;
+  background: var(--white);
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.how-heading {
+  max-width: 680px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.how-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.how-eyebrow-line {
+  width: 25px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.how-heading h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.how-heading h2 span {
+  color: var(--gold-dark);
+}
+
+.how-heading > p {
+  max-width: 560px;
+  margin: 17px auto 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PROCESS GRID
+========================================= */
+
+.how-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* =========================================
+   STEP CARD
+========================================= */
+
+.how-step-card {
+  position: relative;
+  min-width: 0;
+  padding: 20px 20px 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.how-step-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 163, 42, 0.65);
+  box-shadow: 0 15px 35px rgba(2, 32, 61, 0.07);
+}
+
+/* Card Top */
+
+.how-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.how-step-number {
+  color: var(--gold-dark);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.how-step-label {
+  color: #94A3B8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.how-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-left: auto;
+  color: var(--gold-dark);
+  background: var(--gold-soft);
+  border-radius: 6px;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.how-step-card:hover .how-step-icon {
+  background: var(--navy);
+  color: var(--gold);
+}
+
+/* Card Text */
+
+.how-step-card h3 {
+  margin: 0 0 11px;
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.how-step-description {
+  min-height: 72px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Divider */
+
+.how-step-divider {
+  width: 100%;
+  height: 1px;
+  margin: 23px 0;
+  background: var(--border);
+}
+
+/* Points */
+
+.how-step-points {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.how-step-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.how-check-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  color: var(--gold-dark);
+  background: var(--gold-soft);
+  border-radius: 50%;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.how-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 35px;
+  padding: 27px 30px;
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.how-bottom-content > span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.how-bottom-content h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.how-bottom-content p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* CTA Button */
+
+.how-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 20px;
+  color: var(--white);
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.how-cta-button:hover {
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+.how-cta-button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .how-steps-grid {
+    gap: 15px;
+  }
+
+  .how-step-card {
+    padding: 20px 15px;
+  }
+
+  .how-step-card h3 {
+    font-size: 17px;
+  }
+
+  .how-step-description {
+    min-height: 90px;
+  }
+}
+
+/* =========================================
+   MOBILE / TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .how-it-works-section {
+    padding: 25px 0;
+  }
+
+  .how-heading {
+    margin-bottom: 38px;
+  }
+
+  .how-heading h2 {
+    font-size: 34px;
+  }
+
+  .how-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .how-step-card {
+    padding: 24px;
+  }
+
+  .how-card-top {
+    margin-bottom: 22px;
+  }
+
+  .how-step-description {
+    min-height: auto;
+  }
+
+  .how-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .how-cta-button {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .how-it-works-section {
+    padding: 25px 0;
+  }
+
+  .how-heading {
+    margin-bottom: 20px;
+  }
+
+  .how-eyebrow {
+    font-size: 10px;
+  }
+
+  .how-heading h2 {
+    font-size: 29px;
+    letter-spacing: -0.8px;
+  }
+
+  .how-heading > p {
+    font-size: 13px;
+  }
+
+  .how-step-card {
+    padding: 21px;
+  }
+
+  .how-step-number {
+    font-size: 23px;
+  }
+
+  .how-step-card h3 {
+    font-size: 18px;
+  }
+
+  .how-step-description {
+    font-size: 13px;
+  }
+
+  .how-bottom {
+    margin-top: 23px;
+    padding: 21px;
+  }
+
+  .how-bottom-content h3 {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .how-step-card,
+  .how-step-icon,
+  .how-cta-button {
+    transition: none;
+  }
+
+  .how-step-card:hover,
+  .how-cta-button:hover {
+    transform: none;
+  }
+}

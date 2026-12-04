@@ -1,0 +1,366 @@
+
+/* =========================================
+   ABOUT INTRO — WHO WE ARE
+========================================= */
+
+.about-intro {
+  position: relative;
+  padding: 25px 0;
+  overflow: hidden;
+  background: var(--color-off-white, #F8FAFC);
+}
+
+.about-intro__container {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: clamp(45px, 7vw, 100px);
+}
+
+/* =========================================
+   IMAGE AREA
+========================================= */
+
+.about-intro__visual {
+  position: relative;
+  min-width: 0;
+  padding: 0 35px 35px 0;
+}
+
+.about-intro__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 0.91;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #E8EDF1;
+}
+
+.about-intro__photo {
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.about-intro__visual:hover .about-intro__photo {
+  transform: scale(1.04);
+}
+
+.about-intro__image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 65%,
+    rgba(2, 32, 61, 0.32)
+  );
+  pointer-events: none;
+}
+
+/* Image caption */
+
+.about-intro__image-caption {
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-muted, #64748B);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.about-intro__caption-line {
+  width: 34px;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+/* Floating brand card */
+
+.about-intro__visual-tag {
+  position: absolute;
+  right: 0;
+  bottom: 65px;
+  width: 210px;
+  padding: 24px 23px;
+  background: var(--color-navy);
+  border-left: 3px solid var(--color-gold);
+  box-shadow: 0 15px 40px rgba(2, 32, 61, 0.16);
+}
+
+.about-intro__visual-tag span {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--color-gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.about-intro__visual-tag strong {
+  color: var(--color-white);
+  font-size: 17px;
+  line-height: 1.55;
+  letter-spacing: 0.6px;
+}
+
+/* =========================================
+   CONTENT AREA
+========================================= */
+
+.about-intro__content {
+  max-width: 570px;
+}
+
+.about-intro__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: var(--color-dark-gold);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 2.2px;
+}
+
+.about-intro__eyebrow::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+.about-intro__content h2 {
+  margin: 0 0 25px;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: clamp(37px, 4.2vw, 54px);
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.about-intro__content h2 span {
+  display: block;
+  color: var(--color-dark-gold);
+}
+
+.about-intro__description {
+  margin: 0 0 16px;
+  color: var(--color-body, #263F57);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-intro__description--secondary {
+  color: var(--color-muted, #64748B);
+  font-size: 14px;
+}
+
+/* Highlights */
+
+.about-intro__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  margin: 30px 0 32px;
+  padding: 25px 0;
+  border-top: 1px solid var(--color-border, #E9EEF3);
+  border-bottom: 1px solid var(--color-border, #E9EEF3);
+}
+
+.about-intro__highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--color-navy);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.about-intro__highlight svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--color-dark-gold);
+  stroke-width: 1.8;
+}
+
+/* Link */
+
+.about-intro__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--color-navy);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.about-intro__link svg {
+  color: var(--color-dark-gold);
+  transition: transform 0.25s ease;
+}
+
+.about-intro__link:hover {
+  color: var(--color-dark-gold);
+}
+
+.about-intro__link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .about-intro {
+    padding: 20px 0;
+  }
+
+  .about-intro__container {
+    gap: 45px;
+  }
+
+  .about-intro__visual {
+    padding-right: 20px;
+  }
+
+  .about-intro__visual-tag {
+    width: 180px;
+    padding: 20px;
+  }
+
+  .about-intro__content h2 {
+    font-size: clamp(36px, 4.5vw, 46px);
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .about-intro {
+    padding: 25px 0;
+  }
+
+  .about-intro__container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .about-intro__visual {
+    max-width: 560px;
+    padding-right: 25px;
+    padding-bottom: 30px;
+  }
+
+  .about-intro__image {
+    aspect-ratio: 1.12;
+  }
+
+  .about-intro__visual-tag {
+    right: 0;
+    bottom: 55px;
+    width: 185px;
+  }
+
+  .about-intro__content {
+    max-width: 100%;
+  }
+
+  .about-intro__content h2 {
+    font-size: clamp(37px, 7vw, 48px);
+  }
+
+  .about-intro__description {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .about-intro {
+    padding: 20px 0;
+  }
+
+  .about-intro__container {
+    gap: 43px;
+  }
+
+  .about-intro__visual {
+    padding-right: 13px;
+    padding-bottom: 28px;
+  }
+
+  .about-intro__image {
+    aspect-ratio: 0.98;
+  }
+
+  .about-intro__visual-tag {
+    bottom: 48px;
+    width: 155px;
+    padding: 17px 15px;
+  }
+
+  .about-intro__visual-tag span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .about-intro__visual-tag strong {
+    font-size: 14px;
+  }
+
+  .about-intro__image-caption {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .about-intro__content h2 {
+    font-size: 37px;
+    letter-spacing: -1.3px;
+  }
+
+  .about-intro__description {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .about-intro__highlights {
+    gap: 14px;
+    margin: 25px 0;
+    padding: 22px 0;
+  }
+
+  .about-intro__highlight {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-intro *,
+  .about-intro *::before,
+  .about-intro *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.about-intro a:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 5px;
+}

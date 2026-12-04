@@ -1,0 +1,461 @@
+
+/* =========================================
+   ABOUT MISSION & VISION
+   THE REAL TRACK
+========================================= */
+
+.about-mv {
+  position: relative;
+  padding: 25px 0;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.about-mv__container {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.about-mv__heading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-mv__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  color: var(--color-dark-gold);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 2.5px;
+}
+
+.about-mv__eyebrow::before,
+.about-mv__eyebrow::after {
+  content: "";
+  width: 25px;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+.about-mv__heading h2 {
+  margin: 0;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.5vw, 55px);
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.about-mv__heading h2 span {
+  color: var(--color-dark-gold);
+}
+
+.about-mv__heading > p {
+  max-width: 490px;
+  margin: 18px auto 0;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CARD GRID
+========================================= */
+
+.about-mv__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* =========================================
+   COMMON CARD
+========================================= */
+
+.about-mv__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+  padding: 38px;
+  overflow: hidden;
+  border-radius: 7px;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.about-mv__card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(2, 32, 61, 0.13);
+}
+
+.about-mv__card--mission {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+.about-mv__card--vision {
+  background: #F7F5EF;
+  color: var(--color-navy);
+  border: 1px solid #EEE9DD;
+}
+
+/* Decorative circle */
+
+.about-mv__card::after {
+  content: "";
+  position: absolute;
+  top: -110px;
+  right: -110px;
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(212, 163, 42, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about-mv__card--vision::after {
+  border-color: rgba(2, 32, 61, 0.1);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.about-mv__card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 42px;
+}
+
+.about-mv__icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(212, 163, 42, 0.4);
+  border-radius: 50%;
+  background: rgba(212, 163, 42, 0.1);
+  color: var(--color-gold);
+}
+
+.about-mv__card--vision .about-mv__icon {
+  background: rgba(212, 163, 42, 0.12);
+}
+
+.about-mv__number {
+  color: rgba(255, 255, 255, 0.28);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.about-mv__card--vision .about-mv__number {
+  color: rgba(2, 32, 61, 0.2);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.about-mv__label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.about-mv__card--vision .about-mv__label {
+  color: var(--color-dark-gold);
+}
+
+.about-mv__card h3 {
+  max-width: 450px;
+  margin: 0 0 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 2.7vw, 34px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.about-mv__card--mission h3 {
+  color: var(--color-white);
+}
+
+.about-mv__card--vision h3 {
+  color: var(--color-navy);
+}
+
+.about-mv__card h3 span {
+  display: block;
+  color: var(--color-gold);
+}
+
+.about-mv__card--vision h3 span {
+  color: var(--color-dark-gold);
+}
+
+.about-mv__card > p {
+  max-width: 480px;
+  margin: 0 0 30px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-mv__card--mission > p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.about-mv__card--vision > p {
+  color: var(--color-muted);
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.about-mv__card-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.about-mv__card--vision .about-mv__card-footer {
+  border-color: rgba(2, 32, 61, 0.13);
+}
+
+.about-mv__card-footer > span:not(.about-mv__footer-dot) {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 1.1px;
+}
+
+.about-mv__card--vision .about-mv__card-footer > span:not(.about-mv__footer-dot) {
+  color: var(--color-body);
+}
+
+.about-mv__footer-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.about-mv__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 38px;
+  padding-top: 27px;
+  border-top: 1px solid var(--color-border);
+}
+
+.about-mv__bottom p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.about-mv__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  color: var(--color-navy);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.about-mv__link svg {
+  color: var(--color-dark-gold);
+  transition: transform 0.25s ease;
+}
+
+.about-mv__link:hover {
+  color: var(--color-dark-gold);
+}
+
+.about-mv__link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .about-mv {
+    padding: 20px 0;
+  }
+
+  .about-mv__card {
+    min-height: 420px;
+    padding: 30px;
+  }
+
+  .about-mv__card-top {
+    margin-bottom: 35px;
+  }
+
+  .about-mv__card h3 {
+    font-size: 28px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .about-mv {
+    padding: 25px 0;
+  }
+
+  .about-mv__heading {
+    margin-bottom: 38px;
+  }
+
+  .about-mv__heading h2 {
+    font-size: clamp(36px, 7vw, 46px);
+  }
+
+  .about-mv__heading > p {
+    font-size: 14px;
+  }
+
+  .about-mv__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-mv__card {
+    min-height: 370px;
+    padding: 30px;
+  }
+
+  .about-mv__card-top {
+    margin-bottom: 32px;
+  }
+
+  .about-mv__card h3 {
+    max-width: 500px;
+    font-size: 30px;
+  }
+
+  .about-mv__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .about-mv {
+    padding: 20px 0;
+  }
+
+  .about-mv__heading {
+    margin-bottom: 30px;
+  }
+
+  .about-mv__heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.3px;
+  }
+
+  .about-mv__eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+  }
+
+  .about-mv__card {
+    min-height: 0;
+    padding: 25px 22px;
+  }
+
+  .about-mv__card-top {
+    margin-bottom: 30px;
+  }
+
+  .about-mv__icon {
+    width: 51px;
+    height: 51px;
+  }
+
+  .about-mv__number {
+    font-size: 34px;
+  }
+
+  .about-mv__card h3 {
+    font-size: 26px;
+  }
+
+  .about-mv__card > p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .about-mv__card-footer {
+    gap: 7px;
+  }
+
+  .about-mv__card-footer > span:not(.about-mv__footer-dot) {
+    font-size: 8px;
+    letter-spacing: 0.7px;
+  }
+
+  .about-mv__bottom p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-mv *,
+  .about-mv *::before,
+  .about-mv *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.about-mv a:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 5px;
+}

@@ -1,0 +1,230 @@
+
+/* =========================================
+   BUY ENQUIRY CTA
+========================================= */
+
+.buy-enquiry-section {
+  padding: 75px 0;
+  background: var(--white);
+}
+
+.buy-enquiry-wrapper {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 48px 55px;
+  background: var(--navy);
+  border-radius: 8px;
+}
+
+.buy-enquiry-decoration {
+  position: absolute;
+  z-index: -1;
+  top: -150px;
+  right: -80px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(212, 163, 42, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ICON */
+
+.buy-enquiry-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  color: var(--gold);
+  background: rgba(212, 163, 42, 0.13);
+  border: 1px solid rgba(212, 163, 42, 0.3);
+  border-radius: 7px;
+}
+
+/* CONTENT */
+
+.buy-enquiry-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.buy-enquiry-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.buy-enquiry-content h2 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.buy-enquiry-content h2 span {
+  color: var(--gold);
+}
+
+.buy-enquiry-content p {
+  max-width: 590px;
+  margin: 13px 0 22px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ACTIONS */
+
+.buy-enquiry-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.buy-enquiry-whatsapp,
+.buy-enquiry-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 19px;
+  border-radius: 4px;
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.buy-enquiry-whatsapp {
+  color: var(--navy);
+  background: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.buy-enquiry-whatsapp:hover {
+  color: var(--white);
+  background: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+.buy-enquiry-contact {
+  color: var(--white);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.buy-enquiry-contact:hover {
+  color: var(--navy);
+  background: var(--white);
+}
+
+/* BRAND */
+
+.buy-enquiry-brand {
+  align-self: flex-end;
+  flex-shrink: 0;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ACCESSIBILITY */
+
+.buy-enquiry-section a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .buy-enquiry-wrapper {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 38px;
+    gap: 23px;
+  }
+
+  .buy-enquiry-brand {
+    width: 100%;
+    text-align: right;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .buy-enquiry-section {
+    padding: 50px 0;
+  }
+
+  .buy-enquiry-wrapper {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 23px;
+  }
+
+  .buy-enquiry-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .buy-enquiry-content h2 {
+    font-size: 27px;
+  }
+
+  .buy-enquiry-content p {
+    font-size: 12px;
+  }
+
+  .buy-enquiry-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .buy-enquiry-whatsapp,
+  .buy-enquiry-contact {
+    width: 100%;
+  }
+
+  .buy-enquiry-brand {
+    text-align: left;
+    font-size: 9px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .buy-enquiry-whatsapp,
+  .buy-enquiry-contact {
+    transition: none;
+  }
+
+  .buy-enquiry-whatsapp:hover {
+    transform: none;
+  }
+}

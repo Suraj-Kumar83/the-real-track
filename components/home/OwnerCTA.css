@@ -1,0 +1,303 @@
+
+/* =========================================
+   OWNER CTA SECTION
+========================================= */
+
+.owner-cta-section {
+  padding: 25px 0;
+  background: var(--white);
+}
+
+.owner-cta-wrapper {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 25px 30px 15px;
+  background: var(--navy);
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* =========================================
+   DECORATIVE ELEMENTS
+========================================= */
+
+.owner-cta-decoration {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(212, 163, 42, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.owner-cta-decoration-one {
+  top: -180px;
+  left: -100px;
+  width: 300px;
+  height: 300px;
+}
+
+.owner-cta-decoration-two {
+  right: -120px;
+  bottom: -200px;
+  width: 400px;
+  height: 400px;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.owner-cta-content {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.owner-cta-eyebrow {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.owner-cta-content h2 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.owner-cta-content h2 span {
+  display: block;
+  color: var(--gold);
+}
+
+.owner-cta-content p {
+  max-width: 580px;
+  margin: 20px auto 30px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CTA BUTTONS
+========================================= */
+
+.owner-cta-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.owner-cta-primary,
+.owner-cta-secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 13px 23px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-family: var(--font-primary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Primary Button */
+
+.owner-cta-primary {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.owner-cta-primary:hover {
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* Secondary Button */
+
+.owner-cta-secondary {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.owner-cta-secondary:hover {
+  background: var(--white);
+  color: var(--navy);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   WHATSAPP LINK
+========================================= */
+
+.owner-cta-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 25px;
+  color: #69E69A;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.owner-cta-whatsapp:hover {
+  color: #25D366;
+  text-decoration: underline;
+}
+
+/* =========================================
+   BRAND FOOTER
+========================================= */
+
+.owner-cta-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 55px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.owner-cta-brand-line {
+  width: 45px;
+  height: 1px;
+  background: rgba(212, 163, 42, 0.5);
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.owner-cta-section a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .owner-cta-section {
+    padding: 20px 0;
+  }
+
+  .owner-cta-wrapper {
+    padding: 40px 25px 35px;
+  }
+
+  .owner-cta-content h2 {
+    font-size: 37px;
+  }
+
+  .owner-cta-content p {
+    font-size: 14px;
+  }
+
+  .owner-cta-brand {
+    margin-top: 45px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .owner-cta-section {
+    padding: 30px 0;
+  }
+
+  .owner-cta-wrapper {
+    padding: 38px 20px 25px;
+    border-radius: 7px;
+  }
+
+  .owner-cta-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .owner-cta-content h2 {
+    font-size: 30px;
+    letter-spacing: -0.8px;
+  }
+
+  .owner-cta-content p {
+    margin: 17px auto 25px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .owner-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .owner-cta-primary,
+  .owner-cta-secondary {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .owner-cta-whatsapp {
+    font-size: 12px;
+  }
+
+  .owner-cta-brand {
+    gap: 10px;
+    margin-top: 38px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .owner-cta-brand-line {
+    width: 25px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .owner-cta-primary,
+  .owner-cta-secondary,
+  .owner-cta-whatsapp {
+    transition: none;
+  }
+
+  .owner-cta-primary:hover,
+  .owner-cta-secondary:hover {
+    transform: none;
+  }
+}

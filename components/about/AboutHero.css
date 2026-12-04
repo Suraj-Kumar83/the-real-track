@@ -1,0 +1,472 @@
+
+/* =========================================
+   ABOUT HERO — THE REAL TRACK
+========================================= */
+
+.about-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(2, 32, 61, 0.97) 0%,
+      rgba(2, 32, 61, 0.90) 43%,
+      rgba(2, 32, 61, 0.72) 72%,
+      rgba(2, 32, 61, 0.58) 100%
+    ),
+    url("/images/about-hero.png") center 55% / cover no-repeat;
+
+  color: #ffffff;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 560px;
+  height: 560px;
+  top: -240px;
+  right: -100px;
+  border-radius: 50%;
+  background: rgba(212, 163, 42, 0.12);
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.about-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 420px;
+  height: 420px;
+  bottom: -280px;
+  left: 10%;
+  border-radius: 50%;
+  background: rgba(23, 59, 91, 0.55);
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+/* Overlay */
+
+.about-hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      0deg,
+      rgba(2, 32, 61, 0.45) 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(2, 32, 61, 0.18) 0%,
+      transparent 30%
+    );
+  pointer-events: none;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.about-hero__container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding: 20px 32px 35px;
+}
+
+.about-hero__content {
+  max-width: 760px;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.about-hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 42px;
+
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.about-hero__breadcrumb a {
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.about-hero__breadcrumb a:hover {
+  color: #D4A32A !important;
+}
+
+.about-hero__breadcrumb span:nth-child(2) {
+  color: #D4A32A;
+}
+
+.about-hero__breadcrumb span:last-child {
+  color: #ffffff;
+}
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.about-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 23px;
+
+  color: #E5B94F !important;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 2.7px;
+  text-transform: uppercase;
+}
+
+.about-hero__eyebrow svg {
+  width: 17px;
+  height: 17px;
+  color: #E5B94F;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+.about-hero h1 {
+  max-width: 750px;
+  margin: 0;
+
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+
+  font-family: var(--font-heading, "Inter"), sans-serif;
+  font-size: clamp(46px, 5.7vw, 76px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2.8px;
+
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.2);
+}
+
+.about-hero h1 span {
+  display: block;
+  margin-top: 7px;
+
+  color: #D4A32A !important;
+  -webkit-text-fill-color: #D4A32A;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.about-hero__content > p {
+  max-width: 590px;
+  margin: 28px 0 35px;
+
+  color: #F1F5F9 !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.1px;
+
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   CTA BUTTONS
+========================================= */
+
+.about-hero__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.about-hero__primary,
+.about-hero__secondary {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 27px;
+
+  border-radius: 5px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Primary Button */
+
+.about-hero__primary {
+  border: 1px solid #D4A32A;
+  background: #D4A32A;
+  color: #02203D !important;
+
+  box-shadow: 0 8px 24px rgba(212, 163, 42, 0.16);
+}
+
+.about-hero__primary svg {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.about-hero__primary:hover {
+  transform: translateY(-3px);
+  background: #B88619;
+  border-color: #B88619;
+  color: #02203D !important;
+
+  box-shadow: 0 12px 28px rgba(212, 163, 42, 0.23);
+}
+
+.about-hero__primary:hover svg {
+  transform: translateX(4px);
+}
+
+/* Secondary Button */
+
+.about-hero__secondary {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff !important;
+
+  backdrop-filter: blur(8px);
+}
+
+.about-hero__secondary:hover {
+  transform: translateY(-3px);
+  border-color: #D4A32A;
+  background: rgba(212, 163, 42, 0.1);
+  color: #E5B94F !important;
+}
+
+/* =========================================
+   BOTTOM BRAND STRIP
+========================================= */
+
+.about-hero__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  margin-top: 75px;
+  padding-top: 23px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-hero__bottom span {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   TABLET — 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+  .about-hero {
+    min-height: 600px;
+    background-position: 58% center;
+  }
+
+  .about-hero__container {
+    padding: 90px 28px 30px;
+  }
+
+  .about-hero__content {
+    max-width: 690px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(44px, 6.5vw, 64px);
+    letter-spacing: -2px;
+  }
+
+  .about-hero__bottom {
+    margin-top: 65px;
+  }
+}
+
+/* =========================================
+   MOBILE — 768px
+========================================= */
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: auto;
+
+    background:
+      linear-gradient(
+        90deg,
+        rgba(2, 32, 61, 0.96),
+        rgba(2, 32, 61, 0.85)
+      ),
+      url("/images/about-hero.png") center / cover no-repeat;
+  }
+
+  .about-hero__container {
+    padding: 85px 22px 28px;
+  }
+
+  .about-hero__breadcrumb {
+    gap: 9px;
+    margin-bottom: 34px;
+    font-size: 12px;
+  }
+
+  .about-hero__eyebrow {
+    gap: 9px;
+    margin-bottom: 19px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(39px, 8.5vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+  }
+
+  .about-hero h1 span {
+    margin-top: 5px;
+  }
+
+  .about-hero__content > p {
+    max-width: 540px;
+    margin: 22px 0 29px;
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .about-hero__actions {
+    gap: 12px;
+  }
+
+  .about-hero__primary,
+  .about-hero__secondary {
+    min-height: 50px;
+    padding-inline: 21px;
+    font-size: 12px;
+  }
+
+  .about-hero__bottom {
+    margin-top: 55px;
+    padding-top: 20px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE — 480px
+========================================= */
+
+@media (max-width: 480px) {
+  .about-hero__container {
+    padding: 75px 19px 24px;
+  }
+
+  .about-hero__breadcrumb {
+    margin-bottom: 30px;
+  }
+
+  .about-hero__eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(36px, 10vw, 44px);
+    line-height: 1.13;
+    letter-spacing: -1.5px;
+  }
+
+  .about-hero__content > p {
+    margin: 19px 0 25px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .about-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .about-hero__primary,
+  .about-hero__secondary {
+    width: 100%;
+    min-height: 49px;
+  }
+
+  .about-hero__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+    margin-top: 45px;
+  }
+
+  .about-hero__bottom span {
+    font-size: 9px;
+    letter-spacing: 1.6px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-hero *,
+  .about-hero *::before,
+  .about-hero *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.about-hero a:focus-visible {
+  outline: 3px solid #D4A32A;
+  outline-offset: 4px;
+}

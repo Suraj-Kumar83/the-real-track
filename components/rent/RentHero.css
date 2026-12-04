@@ -1,0 +1,267 @@
+
+.rent-hero-section {
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--navy);
+  isolation: isolate;
+}
+
+.rent-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(2, 32, 61, 0.98) 0%,
+      rgba(2, 32, 61, 0.90) 45%,
+      rgba(2, 32, 61, 0.58) 100%
+    ),
+    url("/images/rent-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.rent-hero-content {
+  padding: 25px 0 30px;
+}
+
+.rent-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 42px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+}
+
+.rent-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.rent-breadcrumb a:hover {
+  color: var(--gold);
+}
+
+.rent-breadcrumb span {
+  color: var(--gold);
+}
+
+.rent-hero-text {
+  max-width: 650px;
+}
+
+.rent-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.rent-hero-eyebrow > span {
+  width: 27px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.rent-hero-text h1 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+}
+
+.rent-hero-text h1 span {
+  display: block;
+  color: var(--gold);
+}
+
+.rent-hero-text > p {
+  max-width: 540px;
+  margin: 20px 0 27px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.rent-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.rent-hero-primary,
+.rent-hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 21px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.rent-hero-primary {
+  color: var(--navy);
+  background: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.rent-hero-primary:hover {
+  color: var(--white);
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+.rent-hero-secondary {
+  color: var(--white);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.rent-hero-secondary:hover {
+  color: var(--navy);
+  background: var(--white);
+}
+
+.rent-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+}
+
+.rent-hero-note svg {
+  color: var(--gold);
+}
+
+.rent-hero-bottom {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 16px 0;
+  background: rgba(0, 15, 30, 0.38);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.rent-hero-bottom .container {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.rent-hero-divider {
+  width: 25px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.rent-hero-section a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .rent-hero-section {
+    min-height: 470px;
+  }
+
+  .rent-hero-content {
+    padding: 15px 0 20px;
+  }
+
+  .rent-hero-text h1 {
+    font-size: 43px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .rent-hero-section {
+    min-height: 460px;
+  }
+
+  .rent-hero-background {
+    background-position: 65% center;
+  }
+
+  .rent-hero-content {
+    padding: 15px 0 30px;
+  }
+
+  .rent-breadcrumb {
+    margin-bottom: 35px;
+  }
+
+  .rent-hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .rent-hero-text h1 {
+    font-size: 35px;
+    letter-spacing: -1px;
+  }
+
+  .rent-hero-text > p {
+    font-size: 13px;
+  }
+
+  .rent-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .rent-hero-primary,
+  .rent-hero-secondary {
+    width: 100%;
+  }
+
+  .rent-hero-bottom .container {
+    gap: 9px;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .rent-hero-divider {
+    width: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rent-hero-section a {
+    transition: none;
+  }
+
+  .rent-hero-primary:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,221 @@
+
+.why-choose-section {
+  padding: 20px 0;
+  background: var(--ivory);
+}
+
+.why-choose-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* Left Content */
+
+.why-choose-content {
+  max-width: 440px;
+}
+
+.why-choose-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.why-choose-content h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -1.5px;
+}
+
+.why-choose-content h2 span {
+  color: var(--gold-dark);
+}
+
+.why-choose-description {
+  margin: 20px 0 27px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.why-choose-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.why-choose-cta:hover {
+  color: var(--gold-dark);
+  gap: 15px;
+}
+
+.why-choose-cta:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 5px;
+}
+
+/* Benefit Cards */
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.why-choose-card {
+  min-height: 205px;
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.why-choose-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px rgba(2, 32, 61, 0.06);
+}
+
+.why-choose-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.why-choose-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  color: var(--gold-dark);
+  background: var(--gold-soft);
+  border-radius: 7px;
+}
+
+.why-choose-number {
+  color: #B9C3CE;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.why-choose-card h3 {
+  margin: 0 0 9px;
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.why-choose-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .why-choose-layout {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+  }
+
+  .why-choose-content h2 {
+    font-size: 35px;
+  }
+
+  .why-choose-card {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .why-choose-section {
+    padding: 20px 0;
+  }
+
+  .why-choose-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .why-choose-content {
+    max-width: 560px;
+  }
+
+  .why-choose-content h2 {
+    font-size: 34px;
+  }
+
+  .why-choose-grid {
+    gap: 13px;
+  }
+
+  .why-choose-card {
+    min-height: 190px;
+    padding: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-choose-section {
+    padding: 20px 0;
+  }
+
+  .why-choose-content h2 {
+    font-size: 29px;
+    letter-spacing: -0.8px;
+  }
+
+  .why-choose-description {
+    font-size: 14px;
+  }
+
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .why-choose-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .why-choose-card-top {
+    margin-bottom: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-card,
+  .why-choose-cta {
+    transition: none;
+  }
+
+  .why-choose-card:hover {
+    transform: none;
+  }
+}

@@ -22,6 +22,10 @@ export const metadata: Metadata = {
 
   applicationName: "The Real Track",
 
+  verification: {
+    google: "YOUR_GOOGLE_VERIFICATION_CODE",
+  },
+
   robots: {
     index: true,
     follow: true,
